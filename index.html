@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy – Math to Word</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  body { font-family:'DM Sans',sans-serif; max-width:760px; margin:0 auto; padding:60px 24px 80px; background:#08080c; color:#d0d0e0; line-height:1.8; }
+  h1 { font-family:'Syne',sans-serif; font-size:36px; font-weight:800; color:#f0f0f8; margin-bottom:8px; }
+  .updated { font-size:13px; color:#6b6b88; margin-bottom:48px; }
+  h2 { font-family:'Syne',sans-serif; font-size:20px; font-weight:700; color:#f0f0f8; margin:36px 0 12px; }
+  p, li { font-size:15px; color:#b0b0c8; margin-bottom:12px; }
+  ul { padding-left:20px; }
+  a { color:#7c6af7; }
+  strong { color:#e0e0f0; }
+  .back { display:inline-block; margin-bottom:32px; color:#7c6af7; text-decoration:none; font-size:14px; }
+  .back:hover { text-decoration:underline; }
+  hr { border:none; border-top:1px solid #1e1e26; margin:36px 0; }
+</style>
+</head>
+<body>
+
+<a href="/" class="back">← Back to Math to Word</a>
+
+<h1>Privacy Policy</h1>
+<p class="updated">Last updated: January 2025</p>
+
+<p>Math to Word ("the Extension", "we", "our") is a Chrome browser extension that exports AI conversations to Word documents. This Privacy Policy explains what data we collect, how we use it, and your rights.</p>
+
+<h2>1. Data We Do NOT Collect</h2>
+<p>The Extension processes your AI conversations <strong>entirely within your browser</strong>. We never see, store, or transmit:</p>
+<ul>
+  <li>Your conversation content (messages, math equations, code, etc.)</li>
+  <li>Your browsing history</li>
+  <li>Your AI account credentials</li>
+  <li>Any personal information beyond what you provide for payment</li>
+</ul>
+
+<h2>2. Data We DO Collect</h2>
+
+<p><strong>License verification (paid users only):</strong> When you enter a license key, the Extension sends only the license key string to our verification server. No personal data is sent. The server confirms whether the key is valid and returns the plan type. This is cached locally for 24 hours to minimize server requests.</p>
+
+<p><strong>Export counter (free users only):</strong> The number of exports you have used (0–3) is stored locally in your browser using <code>chrome.storage.local</code>. This value never leaves your device.</p>
+
+<p><strong>Payment information:</strong> If you purchase a subscription, payment is processed by LemonSqueezy or Paddle. We receive only your email address to deliver your license key. We do not store payment card details.</p>
+
+<h2>3. Local Storage</h2>
+<p>The Extension stores the following data locally in your browser:</p>
+<ul>
+  <li><code>exportCount</code> – number of exports used (free tier counter)</li>
+  <li><code>licenseKey</code> – your license key (if activated)</li>
+  <li><code>licenseStatus</code> – active / invalid</li>
+  <li><code>licenseExpiry</code> – timestamp of last successful verification</li>
+  <li><code>licensePlan</code> – weekly or monthly</li>
+</ul>
+<p>You can clear this data at any time by removing the extension or clearing extension storage via <code>chrome://extensions</code>.</p>
+
+<h2>4. Third-Party Services</h2>
+<ul>
+  <li><strong>LemonSqueezy</strong> – payment processing. See <a href="https://www.lemonsqueezy.com/privacy" target="_blank">their privacy policy</a>.</li>
+  <li><strong>Paddle</strong> – payment processing. See <a href="https://www.paddle.com/legal/privacy" target="_blank">their privacy policy</a>.</li>
+  <li><strong>Supabase</strong> – license key database (stores license key, email, plan, expiry). See <a href="https://supabase.com/privacy" target="_blank">their privacy policy</a>.</li>
+  <li><strong>Vercel</strong> – API hosting. See <a href="https://vercel.com/legal/privacy-policy" target="_blank">their privacy policy</a>.</li>
+</ul>
+
+<h2>5. Permissions Used</h2>
+<ul>
+  <li><strong>activeTab</strong> – to read the current AI chat page when you click Export.</li>
+  <li><strong>scripting</strong> – to run the extraction script on the current tab.</li>
+  <li><strong>storage</strong> – to save your export count and license key locally.</li>
+  <li><strong>host_permissions</strong> for claude.ai, chatgpt.com, gemini.google.com, etc. – to allow the extraction script to run only on supported AI sites.</li>
+</ul>
+<p>We do not request permissions to read all websites, your browsing history, or your clipboard.</p>
+
+<h2>6. Data Retention</h2>
+<p>License keys in our database are retained for as long as the subscription is active, plus 90 days after cancellation for support purposes. You may request deletion at any time by emailing us.</p>
+
+<h2>7. Children's Privacy</h2>
+<p>The Extension is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this policy. Significant changes will be noted in the extension's update changelog. Continued use of the Extension after changes constitutes acceptance.</p>
+
+<h2>9. Contact</h2>
+<p>Questions or data deletion requests: <a href="mailto:support@your-domain.com">support@your-domain.com</a></p>
+
+<hr>
+<p style="font-size:13px; color:#4a4a60;">Math to Word is an independent product, not affiliated with Anthropic, OpenAI, Google, or Microsoft.</p>
+
+</body>
+</html>
